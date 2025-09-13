@@ -1,0 +1,20 @@
+body { margin:0; overflow:hidden; background:#ffe6f2; }
+canvas { display:block; }
+
+.butterfly {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  transform-origin: center;
+  animation: flap 0.4s infinite alternate;
+}
+
+.heartIcon {
+  position: absolute;
+  font-size: 24px;
+}
+
+@keyframes flap {
+  from { transform: scaleX(1) rotate(-5deg); }
+  to   { transform: scaleX(0.7) rotate(5deg); }
+}
